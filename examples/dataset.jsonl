@@ -1,0 +1,3 @@
+{"id":1,"action":"login","user":"alice"}
+{"id":2,"action":"logout","user":"bob"}
+{"id":3,"action":"login","user":"charlie"}

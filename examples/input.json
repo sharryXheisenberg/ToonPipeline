@@ -1,0 +1,11 @@
+{
+  "name": "Saurabh",
+  "location": "Bengaluru",
+  "project": "json2toon",
+  "users": [
+    { "id": 1, "name": "Alice", "role": "admin" },
+    { "id": 2, "name": "Bob", "role": "user" },
+    { "id": 3, "name": "Charlie", "role": "moderator" }
+  ],
+  "status": true
+}
